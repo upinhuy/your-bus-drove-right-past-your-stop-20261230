@@ -6,6 +6,8 @@
 
 Entry for the [make.fun bounty "Your Bus Drove Right Past Your Stop — One-Sentence Excuse"](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64).
 
+Referral: https://make.fun/r/hv9zk8y5
+
 `main.py` writes one sentence to `/output/entry.txt`: the excuse the bus
 itself makes for driving right past your stop while you stood there waving.
 
